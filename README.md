@@ -15,8 +15,8 @@ Use it for lead generation, CRM enrichment, market mapping, investment research 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [ClearedJobs Job API](#clearedjobs-job-api) | `/v2/clearedjobs/job` | 1 | Fetch one cleared job by its URL or by a slug that ends in the numeric id. |
-| [ClearedJobs Search API](#clearedjobs-search-api) | `/v2/clearedjobs/search` | 1 | Search cleared jobs by keyword. Only the first HTML page is available, so pagination.next is null and page 2 returns 404. |
+| [ClearedJobs Job API](#clearedjobs-job-api) | `/v2/clearedjobs/job` | 100 | Fetch one cleared job by its URL or by a slug that ends in the numeric id. |
+| [ClearedJobs Search API](#clearedjobs-search-api) | `/v2/clearedjobs/search` | 100 | Search cleared jobs by keyword. Only the first HTML page is available, so pagination.next is null and page 2 returns 404. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Fetch one cleared job by its URL or by a slug that ends in the numeric id.
 
-`GET | POST https://api.piloterr.com/v2/clearedjobs/job` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/clearedjobs/job` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -176,7 +176,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search cleared jobs by keyword. Only the first HTML page is available, so pagination.next is null and page 2 returns 404.
 
-`GET | POST https://api.piloterr.com/v2/clearedjobs/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/clearedjobs/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -345,7 +345,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/clearedjobs/job` **1**, `/v2/clearedjobs/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/clearedjobs/job` **100**, `/v2/clearedjobs/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the ClearedJobs API return?
 
