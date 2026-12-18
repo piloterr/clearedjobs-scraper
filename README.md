@@ -8,15 +8,15 @@
 
 The **Piloterr ClearedJobs Scraper API** lets you extract public data from ClearedJobs as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **ClearedJobs Job API** — Fetch one cleared job by its URL or by a slug that ends in the numeric id.
-- **ClearedJobs Search API** — Search cleared jobs by keyword.
+- **ClearedJobs Job API** — ClearedJobs job API: fetch one cleared job posting by URL or slug, with the security clearance from the posting and the full job description.
+- **ClearedJobs Search API** — Search ClearedJobs.net cleared jobs by keyword or jobs URL.
 
 Use it for lead generation, CRM enrichment, market mapping, investment research or job market analytics.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [ClearedJobs Job API](#clearedjobs-job-api) | `/v2/clearedjobs/job` | 100 | Fetch one cleared job by its URL or by a slug that ends in the numeric id. |
-| [ClearedJobs Search API](#clearedjobs-search-api) | `/v2/clearedjobs/search` | 100 | Search cleared jobs by keyword. Only the first HTML page is available, so pagination.next is null and page 2 returns 404. |
+| [ClearedJobs Job API](#clearedjobs-job-api) | `/v2/clearedjobs/job` | 100 | ClearedJobs job API |
+| [ClearedJobs Search API](#clearedjobs-search-api) | `/v2/clearedjobs/search` | 100 | Search ClearedJobs.net cleared jobs by keyword or jobs URL. Returns job cards and the total result count. Only the first results page is available. |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## ClearedJobs Job API
 
-Fetch one cleared job by its URL or by a slug that ends in the numeric id.
+ClearedJobs job API: fetch one cleared job posting by URL or slug, with the security clearance from the posting and the full job description.
 
 `GET | POST https://api.piloterr.com/v2/clearedjobs/job` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -174,7 +174,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## ClearedJobs Search API
 
-Search cleared jobs by keyword. Only the first HTML page is available, so pagination.next is null and page 2 returns 404.
+Search ClearedJobs.net cleared jobs by keyword or jobs URL. Returns job cards and the total result count. Only the first results page is available.
 
 `GET | POST https://api.piloterr.com/v2/clearedjobs/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
